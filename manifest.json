@@ -1,0 +1,22 @@
+{
+  "name": "温磊的增肥日记",
+  "short_name": "增肥日记",
+  "description": "记录每天吃了多少食物，包括烧烤炸鸡等",
+  "start_url": "./增肥日记.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#3e2c1c",
+  "theme_color": "#5c3d2e",
+  "icons": [
+    {
+      "src": "./app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

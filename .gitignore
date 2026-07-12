@@ -1,0 +1,12 @@
+# 忽略所有文件
+*
+
+# 只保留 PWA 需要的文件
+!增肥日记.html
+!manifest.json
+!sw.js
+!app-icon-192.png
+!app-icon-512.png
+!README.md
+!CNAME
+!.gitignore
